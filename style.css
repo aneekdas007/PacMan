@@ -1,0 +1,118 @@
+body{
+	background-image: radial-gradient(white,grey,black);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: 100% 100vh;
+	padding: 0;
+	margin: 0;
+}
+.introBox{
+	z-index: 1;
+}
+canvas{
+	background-image: url('bg.png');
+	background-repeat: no-repeat;
+	display: block;
+	margin: auto;
+}
+.playBox{
+	display: block;
+	margin: 15px auto;
+	z-index: 1;
+}
+.logo{
+	border-radius: 15px;
+	width: 65%;
+	height: auto;
+	display: block;
+	margin: auto;
+	margin-top: 20px;
+	box-shadow: 5px 10px 15px purple;
+}
+.instruction{
+	font-size: 40px;
+	font-weight: bold;
+	padding-top: 20px;
+	text-align: center;
+	font-family: 'Agency FB';
+}
+.instruction span{
+	color: #0063e6;
+}
+button.start{
+	border-radius: 50px;
+	display: block;
+	margin: 20px auto 40px auto;
+	font-size: 45px;
+	background-color: gold;
+	font-weight: bold;
+	text-align: center;
+	padding: 20px;
+	width: 30%;
+	cursor: pointer;
+	outline: none;
+	border: 3px solid purple;
+	font-family: 'Magneto';
+	color: #9200c7;
+	text-shadow: 5px 5px 5px violet;
+	transition: 0.2s ease-out;
+}
+button.start:hover{
+	transition: 0.2s ease-in;
+	background-color: #ffb61a;
+	box-shadow: 3px 3px 3px violet;
+}
+.notifyBox{
+	margin: 0;
+	border-radius: 20px;
+	background-color: #ffe66b;
+	color: white;
+	text-shadow: 3px 3px 3px black;
+	font-size: 50px;
+	text-align: center;
+	padding: 30px;
+	width: 400px;
+	position: fixed;
+	top: 120px;
+	left: calc(50% - 200px - 20px);
+	border: 5px solid purple;
+	box-shadow: 5px 5px 5px violet;
+	font-weight: bold;
+	font-family: 'Magneto';
+	z-index: 2;
+}
+#notifyText{
+	margin-bottom: 25px;
+}
+.notifyScores{
+	font-size: 30px;
+}
+#replay{
+	font-size: 30px;
+	padding: 10px;
+	width: 50%;
+	background-color: #ffbb00;
+}
+#replay:hover{
+	background-color: #ffa629;
+}
+.score{
+	margin: auto;
+	font-size: 25px;
+	color: white;
+	position: absolute;
+	right: calc(50% - 300px);
+	font-family: 'Papyrus';
+	font-weight: bold;
+}
+.pacImg{
+	width: 30px;
+}
+.lives{
+	position: absolute;
+	left: calc(50% - 300px);
+	margin: 5px;
+}
+.hidden{
+	display: none;
+}
