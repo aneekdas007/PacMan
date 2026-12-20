@@ -45,7 +45,7 @@ An interactive browser-based Pac-Man game built using **HTML, CSS, and Vanilla J
 1. Clone the repository:
 
    ```bash
-   git clone <[repository-url](https://github.com/aneekdas007/PacMan/)>
+   git clone https://github.com/aneekdas007/PacMan.git
    ```
 
 2. Open the project folder.
